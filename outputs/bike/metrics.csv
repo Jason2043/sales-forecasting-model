@@ -1,0 +1,16 @@
+period,model,RMSE,MAE,rows
+CV 1,7-day mean,46.93521,26.34320,420
+CV 1,Linear regression,45.20304,25.10703,420
+CV 1,Random forest,45.53626,25.67764,420
+CV 2,7-day mean,44.71864,26.68776,420
+CV 2,Linear regression,42.96261,25.72034,420
+CV 2,Random forest,44.70684,27.11819,420
+CV 3,7-day mean,48.16831,28.01361,420
+CV 3,Linear regression,45.98943,27.16266,420
+CV 3,Random forest,45.92926,28.45866,420
+CV pooled,7-day mean,46.62924,27.01485,1260
+CV pooled,Linear regression,44.73674,25.99668,1260
+CV pooled,Random forest,45.39364,27.08483,1260
+Test,7-day mean,48.79037,28.43078,840
+Test,Linear regression,47.64830,27.47000,840
+Test,Random forest,47.12801,27.06777,840

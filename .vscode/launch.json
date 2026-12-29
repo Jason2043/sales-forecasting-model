@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Daily sales | Bike orders",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/daily/run.py",
+      "args": [
+        "bike"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Daily sales | 10 stores x 50 categories (simulation)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/daily/run.py",
+      "args": [
+        "simulation"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Forecast bike store revenue",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/forecast.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}

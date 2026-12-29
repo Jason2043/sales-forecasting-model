@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.DS_Store
+outputs/custom/
+data/
+*.ipynb
+bike_forecast_outputs/
+outputs/*.csv
+outputs/revenue.png
+outputs/*/backtest.csv
+outputs/*/outliers.csv
+outputs/*/missing.csv
+outputs/*/forecast.csv
